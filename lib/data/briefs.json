@@ -1,0 +1,94 @@
+[
+  {
+    "id": "banque-b2b",
+    "sector": "banque",
+    "domain": "B2B",
+    "title": "Solution de paiement B2B pour entreprises",
+    "description": "Développer une solution de paiement innovante pour les transactions inter-entreprises",
+    "context": "Les entreprises rencontrent des difficultés avec les paiements B2B traditionnels : délais longs, frais élevés, manque de transparence. Notre solution digitale transforme cette expérience.",
+    "objectives": [
+      "Réduire les délais de paiement de 50%",
+      "Diminuer les coûts transactionnels",
+      "Améliorer la traçabilité des paiements"
+    ]
+  },
+  {
+    "id": "banque-b2c",
+    "sector": "banque",
+    "domain": "B2C",
+    "title": "Application bancaire mobile nouvelle génération",
+    "description": "Créer une expérience bancaire mobile intuitive et sécurisée pour les particuliers",
+    "context": "Les clients bancaires recherchent une expérience plus fluide, personnalisée et accessible depuis leur mobile. Notre app répond à ces attentes.",
+    "objectives": [
+      "Augmenter l'engagement utilisateur de 40%",
+      "Réduire les appels au service client de 30%",
+      "Améliorer la satisfaction client"
+    ]
+  },
+  {
+    "id": "assurance-b2c",
+    "sector": "assurance",
+    "domain": "B2C",
+    "title": "Plateforme d'assurance santé digitale",
+    "description": "Simplifier la gestion des assurances santé pour les particuliers",
+    "context": "Les démarches administratives liées à l'assurance santé sont complexes et chronophages. Notre plateforme digitalise et simplifie ces processus.",
+    "objectives": [
+      "Réduire le temps de gestion de 60%",
+      "Améliorer la compréhension des remboursements",
+      "Augmenter la satisfaction client"
+    ]
+  },
+  {
+    "id": "retail-b2c",
+    "sector": "retail",
+    "domain": "B2C",
+    "title": "Expérience d'achat omnicanale",
+    "description": "Créer une expérience d'achat fluide entre magasin physique et digital",
+    "context": "Les consommateurs naviguent entre canaux physiques et digitaux. Notre solution unifie cette expérience pour une cohérence totale.",
+    "objectives": [
+      "Augmenter le panier moyen de 25%",
+      "Améliorer la rétention client",
+      "Optimiser l'inventaire cross-canal"
+    ]
+  },
+  {
+    "id": "luxe-b2c",
+    "sector": "luxe",
+    "domain": "B2C",
+    "title": "Expérience client premium digitale",
+    "description": "Élever l'expérience digitale pour les marques de luxe",
+    "context": "Le luxe doit maintenir son excellence en ligne. Notre plateforme offre une expérience premium qui reflète les valeurs de la marque.",
+    "objectives": [
+      "Renforcer l'image de marque premium",
+      "Augmenter la conversion en ligne",
+      "Créer une communauté de clients fidèles"
+    ]
+  },
+  {
+    "id": "santé-b2c",
+    "sector": "santé",
+    "domain": "B2C",
+    "title": "Application de suivi santé personnalisé",
+    "description": "Aider les patients à mieux gérer leur santé au quotidien",
+    "context": "Les patients cherchent à être plus actifs dans la gestion de leur santé. Notre app offre un accompagnement personnalisé et des outils de suivi.",
+    "objectives": [
+      "Améliorer l'observance thérapeutique",
+      "Réduire les consultations non nécessaires",
+      "Augmenter l'engagement patient"
+    ]
+  },
+  {
+    "id": "énergie-b2b",
+    "sector": "énergie",
+    "domain": "B2B",
+    "title": "Plateforme de gestion énergétique pour entreprises",
+    "description": "Optimiser la consommation énergétique des entreprises",
+    "context": "Les entreprises doivent réduire leur empreinte carbone tout en maîtrisant leurs coûts énergétiques. Notre solution offre une visibilité et des outils d'optimisation.",
+    "objectives": [
+      "Réduire la consommation énergétique de 20%",
+      "Diminuer les coûts énergétiques",
+      "Améliorer le reporting RSE"
+    ]
+  }
+]
+

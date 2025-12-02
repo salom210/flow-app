@@ -1,0 +1,33 @@
+[
+  {
+    "id": "GPT",
+    "name": "ChatGPT (OpenAI)",
+    "prompt": "Tu es un expert en storytelling et création de pitch decks. À partir du contexte suivant, génère une storyline structurée pour un pitch deck impactant.\n\nContexte du brief:\n{context}\n\nObjectif du pitch:\n{objective}\n\nTechnique de storytelling choisie:\n{storytelling}\n\nGénère une storyline détaillée avec:\n- Une structure claire adaptée à la technique choisie\n- Des points clés pour chaque section\n- Des transitions fluides\n- Un appel à l'action fort\n\nSois créatif tout en restant professionnel et aligné avec les objectifs business.",
+    "carbonFootprint": "~0.2g CO2 par requête"
+  },
+  {
+    "id": "Gemini",
+    "name": "Google Gemini",
+    "prompt": "Tu es un consultant expert en stratégie et storytelling. Crée une storyline captivante pour un pitch deck basée sur ces informations:\n\nBrief:\n{context}\n\nObjectif:\n{objective}\n\nApproche narrative:\n{storytelling}\n\nDéveloppe une structure narrative cohérente qui:\n- Raconte une histoire engageante\n- Met en valeur les bénéfices clés\n- Inclut des éléments de preuve\n- Se termine par un appel à l'action mémorable\n\nAdapte le ton au secteur et au domaine cible.",
+    "carbonFootprint": "~0.15g CO2 par requête"
+  },
+  {
+    "id": "Claude",
+    "name": "Claude (Anthropic)",
+    "prompt": "En tant qu'expert en communication stratégique, développe une storyline pour pitch deck qui combine rigueur analytique et impact émotionnel.\n\nContexte:\n{context}\n\nObjectifs:\n{objective}\n\nStructure narrative:\n{storytelling}\n\nCrée une narration qui:\n- Établit la crédibilité dès le début\n- Construit progressivement l'argumentation\n- Utilise des données et exemples concrets\n- Inspire confiance et action\n\nAssure-toi que chaque section renforce le message principal.",
+    "carbonFootprint": "~0.18g CO2 par requête"
+  },
+  {
+    "id": "Llama",
+    "name": "Llama (Meta)",
+    "prompt": "Génère une storyline structurée pour un pitch deck professionnel.\n\nInformations:\n- Brief: {context}\n- Objectif: {objective}\n- Technique: {storytelling}\n\nStructure la storyline en sections logiques avec:\n- Introduction percutante\n- Développement des arguments clés\n- Preuves et exemples\n- Conclusion avec CTA\n\nMaintiens un ton professionnel et adapté au contexte business.",
+    "carbonFootprint": "~0.1g CO2 par requête (modèle open-source)"
+  },
+  {
+    "id": "Perplexity",
+    "name": "Perplexity AI",
+    "prompt": "Crée une storyline pour pitch deck en t'appuyant sur les meilleures pratiques du secteur.\n\nBrief:\n{context}\n\nObjectifs:\n{objective}\n\nApproche narrative:\n{storytelling}\n\nDéveloppe une structure qui:\n- S'appuie sur des insights sectoriels\n- Combine storytelling et données\n- Reste concise et impactante\n- Guide vers une décision claire\n\nInclus des références et exemples pertinents si possible.",
+    "carbonFootprint": "~0.25g CO2 par requête (inclut recherche web)"
+  }
+]
+

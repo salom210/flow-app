@@ -1,0 +1,67 @@
+[
+  {
+    "id": "hero-journey",
+    "name": "Hero's Journey",
+    "description": "Le parcours du héros : une structure narrative épique qui suit un protagoniste à travers des défis et transformations.",
+    "structure": [
+      "Ordre initial (situation actuelle)",
+      "Appel à l'aventure (opportunité/problème)",
+      "Refus de l'appel (résistance)",
+      "Rencontre du mentor (guidance)",
+      "Traversée du seuil (engagement)",
+      "Épreuves et alliés (développement)",
+      "Approche de la caverne (préparation)",
+      "Épreuve suprême (défi principal)",
+      "Récompense (solution)",
+      "Retour (résultats)",
+      "Résurrection (transformation)",
+      "Retour avec l'élixir (bénéfices)"
+    ],
+    "recommendation": "Idéal pour les projets de transformation majeure ou les lancements de produits innovants."
+  },
+  {
+    "id": "probleme-tension-resolution",
+    "name": "Problème → Tension → Résolution",
+    "description": "Structure classique qui identifie un problème, crée de la tension, puis présente la résolution.",
+    "structure": [
+      "Problème identifié (douleur actuelle)",
+      "Amplification de la tension (conséquences)",
+      "Impact mesurable (coûts, pertes)",
+      "Présentation de la solution",
+      "Preuve de concept (cas d'usage)",
+      "Résolution et bénéfices",
+      "Appel à l'action"
+    ],
+    "recommendation": "Parfait pour les pitchs business orientés ROI et résolution de problèmes concrets."
+  },
+  {
+    "id": "before-after-bridge",
+    "name": "Before/After/Bridge",
+    "description": "Contraste clair entre la situation actuelle, la situation idéale, et le pont pour y arriver.",
+    "structure": [
+      "Before : État actuel (douleurs, limitations)",
+      "After : Vision idéale (bénéfices, résultats)",
+      "Bridge : Solution (comment y arriver)",
+      "Preuve sociale (témoignages, cas clients)",
+      "Étapes concrètes",
+      "Appel à l'action"
+    ],
+    "recommendation": "Excellent pour les présentations courtes et impactantes, notamment pour les startups."
+  },
+  {
+    "id": "jtbd",
+    "name": "Jobs To Be Done (JTBD) narratif",
+    "description": "Structure centrée sur les 'jobs' que les utilisateurs cherchent à accomplir, racontée de manière narrative.",
+    "structure": [
+      "Contexte utilisateur (qui, quand, où)",
+      "Job à accomplir (objectif fonctionnel et émotionnel)",
+      "Obstacles actuels (frustrations)",
+      "Solution proposée (comment elle accomplit le job)",
+      "Moment de vérité (expérience utilisateur)",
+      "Résultats mesurables",
+      "Appel à l'action"
+    ],
+    "recommendation": "Idéal pour les pitchs centrés utilisateur et les produits B2C avec forte dimension émotionnelle."
+  }
+]
+

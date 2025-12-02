@@ -1,0 +1,69 @@
+{
+  "criteria": {
+    "structure": {
+      "weight": 0.25,
+      "description": "Qualité de la structure narrative et cohérence du pitch",
+      "maxPoints": 5
+    },
+    "clarity": {
+      "weight": 0.25,
+      "description": "Clarté du message et facilité de compréhension",
+      "maxPoints": 5
+    },
+    "prompt": {
+      "weight": 0.25,
+      "description": "Complétude et qualité du prompt généré",
+      "maxPoints": 5
+    },
+    "validation": {
+      "weight": 0.25,
+      "description": "Validation qualité (checklist complétée)",
+      "maxPoints": 5
+    }
+  },
+  "badge": {
+    "name": "Pitch Master",
+    "threshold": 4,
+    "description": "Débloqué lorsque le score moyen atteint 4 étoiles ou plus"
+  },
+  "qualityChecklist": {
+    "items": [
+      {
+        "id": "coherence-chiffres",
+        "label": "Cohérence des chiffres",
+        "description": "Vérifier que tous les chiffres et statistiques sont cohérents et vérifiables"
+      },
+      {
+        "id": "alignement-brief",
+        "label": "Alignement avec le brief",
+        "description": "S'assurer que le pitch répond bien aux objectifs du brief initial"
+      },
+      {
+        "id": "absence-inventes",
+        "label": "Absence d'éléments inventés",
+        "description": "Vérifier qu'aucune information factuelle n'a été inventée ou exagérée"
+      },
+      {
+        "id": "clarte-narrative",
+        "label": "Clarté narrative",
+        "description": "Le récit est clair, logique et facile à suivre"
+      },
+      {
+        "id": "cta-clair",
+        "label": "CTA clair",
+        "description": "L'appel à l'action est explicite et actionnable"
+      },
+      {
+        "id": "neutralite-exemples",
+        "label": "Neutralité des exemples",
+        "description": "Les exemples utilisés sont neutres et ne créent pas de biais"
+      },
+      {
+        "id": "correction-approximations",
+        "label": "Correction des approximations",
+        "description": "Toutes les approximations ont été corrigées et précisées"
+      }
+    ]
+  }
+}
+
